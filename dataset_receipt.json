@@ -1,0 +1,20 @@
+{
+  "source": "https://codeload.github.com/SartajBhuvaji/Brain-Tumor-Classification-DataSet/zip/refs/heads/master",
+  "archive": "Brain-Tumor-Classification-DataSet-master.zip",
+  "archive_sha256": "036a7526ab755cfea015e5e51ba687729eeb8fb3dddb4b80dda2e7b3d1c0654b",
+  "archive_bytes": 91198591,
+  "extracted_image_counts": {
+    "training": {
+      "glioma_tumor": 826,
+      "meningioma_tumor": 822,
+      "no_tumor": 395,
+      "pituitary_tumor": 827
+    },
+    "testing": {
+      "glioma_tumor": 100,
+      "meningioma_tumor": 115,
+      "no_tumor": 105,
+      "pituitary_tumor": 74
+    }
+  }
+}

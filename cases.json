@@ -1,0 +1,112 @@
+[
+  {
+    "case": "A_tumor_correct",
+    "path": "testing/meningioma_tumor/image(36).jpg",
+    "actual": "Meningioma",
+    "prediction": "Meningioma",
+    "softmax": 0.7164933681488037,
+    "target_logit": 0.19962377846240997,
+    "sum_lrp": 0.2306119203567505,
+    "metrics": {
+      "top_attribution_jaccard": 0.054982817869415807,
+      "lrp": {
+        "pixels_masked": 921,
+        "top_mask_logit_drop": 2.405984401702881,
+        "random_mask_mean_logit_drop": 3.1751186847686768
+      },
+      "grad_cam": {
+        "pixels_masked": 921,
+        "top_mask_logit_drop": 0.6693488955497742,
+        "random_mask_mean_logit_drop": 3.09124493598938
+      }
+    }
+  },
+  {
+    "case": "B_no_tumor_correct",
+    "path": "testing/no_tumor/image(39).jpg",
+    "actual": "No tumor",
+    "prediction": "No tumor",
+    "softmax": 0.855857253074646,
+    "target_logit": 1.8335717916488647,
+    "sum_lrp": -1.8278300762176514,
+    "metrics": {
+      "top_attribution_jaccard": 0.06105990783410138,
+      "lrp": {
+        "pixels_masked": 921,
+        "top_mask_logit_drop": -0.47095608711242676,
+        "random_mask_mean_logit_drop": 1.171936273574829
+      },
+      "grad_cam": {
+        "pixels_masked": 921,
+        "top_mask_logit_drop": 1.6431187391281128,
+        "random_mask_mean_logit_drop": 1.2555444240570068
+      }
+    }
+  },
+  {
+    "case": "C_false_negative",
+    "path": "testing/meningioma_tumor/image(39).jpg",
+    "actual": "Meningioma",
+    "prediction": "No tumor",
+    "softmax": 0.7247400283813477,
+    "target_logit": -0.06067650765180588,
+    "sum_lrp": -1.4490681886672974,
+    "metrics": {
+      "top_attribution_jaccard": 0.055587392550143264,
+      "lrp": {
+        "pixels_masked": 921,
+        "top_mask_logit_drop": 0.6690160632133484,
+        "random_mask_mean_logit_drop": -1.5787149667739868
+      },
+      "grad_cam": {
+        "pixels_masked": 921,
+        "top_mask_logit_drop": 0.20123238861560822,
+        "random_mask_mean_logit_drop": -1.6620515584945679
+      }
+    }
+  },
+  {
+    "case": "D_false_positive",
+    "path": "testing/no_tumor/image(74).jpg",
+    "actual": "No tumor",
+    "prediction": "Pituitary tumor",
+    "softmax": 0.5178000926971436,
+    "target_logit": 0.2650178372859955,
+    "sum_lrp": 1.5052409172058105,
+    "metrics": {
+      "top_attribution_jaccard": 0.025041736227045076,
+      "lrp": {
+        "pixels_masked": 921,
+        "top_mask_logit_drop": 1.0730006694793701,
+        "random_mask_mean_logit_drop": -0.1159714013338089
+      },
+      "grad_cam": {
+        "pixels_masked": 921,
+        "top_mask_logit_drop": 2.931140899658203,
+        "random_mask_mean_logit_drop": -0.027860164642333984
+      }
+    }
+  },
+  {
+    "case": "E_wrong_subtype",
+    "path": "testing/meningioma_tumor/image.jpg",
+    "actual": "Meningioma",
+    "prediction": "Glioma",
+    "softmax": 0.5936680436134338,
+    "target_logit": 0.14693322777748108,
+    "sum_lrp": -1.0786054134368896,
+    "metrics": {
+      "top_attribution_jaccard": 0.04421768707482993,
+      "lrp": {
+        "pixels_masked": 921,
+        "top_mask_logit_drop": 3.6169958114624023,
+        "random_mask_mean_logit_drop": 4.270922660827637
+      },
+      "grad_cam": {
+        "pixels_masked": 921,
+        "top_mask_logit_drop": 2.31050968170166,
+        "random_mask_mean_logit_drop": 4.349020957946777
+      }
+    }
+  }
+]
